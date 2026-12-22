@@ -192,21 +192,41 @@
   }
   section.hero{
     background:#F7F3E7;
-    color:var(--ink);
-    padding:24px 0 30px;
+    color:#1B3B2B;
+    padding:0;
+    isolation:isolate;
+    overflow:hidden;
   }
-  .hero-banner{width:100%;max-width:none;margin:0;}
-  .hero-art{
-    margin:0;border:0;border-radius:0;overflow:hidden;
-    box-shadow:none;
-    background:#F7F3E7;
+  .hero-inner{
+    display:flex;align-items:center;justify-content:center;
+    gap:clamp(14px,3.4vw,52px);
+    width:100%;max-width:1180px;margin:0 auto;
+    padding:clamp(20px,3vw,42px) clamp(18px,4vw,48px) clamp(24px,3.4vw,46px);
   }
-  .hero-art img{
-    display:block;width:100%;height:auto;max-height:520px;
-    object-fit:contain;object-position:center;
-    background:#F7F3E7;
+  .hero-logo{flex:0 0 auto;width:clamp(190px,27vw,360px);}
+  .hero-logo img{
+    display:block;width:100%;height:auto;
+    mix-blend-mode:darken;
   }
-  .hero-cta{display:flex;justify-content:center;margin-top:18px;padding:0 16px;}
+  .hero-copy{flex:1 1 auto;min-width:0;max-width:620px;}
+  .hero-name{
+    margin:0;
+    font-family:"Nanum Myeongjo","Noto Serif KR","Batang","AppleMyungjo",serif;
+    font-size:clamp(38px,5.2vw,66px);
+    line-height:1.15;letter-spacing:-.02em;font-weight:800;color:#1B3B2B;
+  }
+  .hero-sub{
+    margin:6px 0 0;
+    font-size:clamp(17px,2vw,25px);
+    font-weight:700;letter-spacing:-.01em;color:#1B3B2B;
+  }
+  .hero-rule{height:2px;background:#A07C3A;border-radius:2px;margin:clamp(14px,1.9vw,22px) 0 0;}
+  .hero-quote{
+    margin:clamp(14px,1.9vw,22px) 0 0;
+    font-size:clamp(18px,2.3vw,29px);
+    line-height:1.5;font-weight:600;letter-spacing:-.02em;color:#1B3B2B;
+  }
+  .hero-cta{display:flex;justify-content:flex-start;margin-top:clamp(16px,2.2vw,26px);}
   .kakao-btn{
     display:inline-flex;align-items:center;justify-content:center;gap:8px;
     text-align:center;max-width:100%;
@@ -241,9 +261,14 @@
     font-size:13px;font-weight:600;color:var(--navy-soft);
     border:1px solid var(--line);background:var(--wash);border-radius:999px;padding:7px 14px;
   }
+  @media (max-width:760px){
+    .hero-inner{flex-direction:column;gap:8px;padding:14px 20px 26px;}
+    .hero-logo{width:min(58vw,240px);}
+    .hero-copy{text-align:center;max-width:560px;}
+    .hero-cta{justify-content:center;}
+    .hero-cta .kakao-btn{width:100%;}
+  }
   @media (max-width:900px){
-    section.hero{padding:10px 0 18px;}
-    .hero-cta{margin-top:14px;}
     section#about{padding-top:24px;}
     .intro{padding-bottom:28px;margin-bottom:30px;}
     .intro p.lead{font-size:15.5px;}
@@ -370,13 +395,19 @@
 </header>
 
 <section class="hero" id="top">
-  <div class="hero-banner">
-    <figure class="hero-art">
-      <img src="koreanbit-og.png?v=2" alt="국어빛 대표 배너 — 펜촉과 펼친 책, ‘감’으로 풀던 국어를 ‘근거와 기준’으로" width="1200" height="630">
-    </figure>
-  </div>
-  <div class="hero-cta">
-    <a class="kakao-btn" href="https://open.kakao.com/o/sTWfDY1i" target="_blank" rel="noopener">💬 고등 국어 학습 Q&A · 자료 문의 (오픈채팅)</a>
+  <div class="hero-inner">
+    <div class="hero-logo">
+      <img src="koreanbit-logo.png" alt="국어빛 로고 — 펜촉과 펼친 책" width="1024" height="1024">
+    </div>
+    <div class="hero-copy">
+      <p class="hero-name">국어빛</p>
+      <p class="hero-sub">고등 국어 연구소</p>
+      <div class="hero-rule" aria-hidden="true"></div>
+      <p class="hero-quote">‘감’으로 풀던 국어를<br>‘근거와 기준’으로</p>
+      <div class="hero-cta">
+        <a class="kakao-btn" href="https://open.kakao.com/o/sTWfDY1i" target="_blank" rel="noopener">💬 고등 국어 학습 Q&A · 자료 문의 (오픈채팅)</a>
+      </div>
+    </div>
   </div>
 </section>
 
