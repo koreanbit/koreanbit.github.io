@@ -1,4 +1,4 @@
-# 국어빛 고등 국어 연구소 — https://phy9747.github.io/
+# 국어빛 고등 국어 연구소 — https://koreanbit.github.io/
 User-agent: *
 Allow: /
 
@@ -41,4 +41,4 @@ Allow: /
 User-agent: NaverBot
 Allow: /
 
-Sitemap: https://phy9747.github.io/sitemap.xml
+Sitemap: https://koreanbit.github.io/sitemap.xml
