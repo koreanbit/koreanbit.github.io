@@ -18,10 +18,10 @@
 <meta property="og:site_name" content="국어빛 고등 국어 연구소">
 <meta property="og:locale" content="ko_KR">
 <meta property="og:url" content="https://koreanbit.github.io/">
-<meta property="og:image" content="https://koreanbit.github.io/koreanbit-og.png?v=2">
+<meta property="og:image" content="https://koreanbit.github.io/koreanbit-og.png?v=3">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="국어빛 대표 배너 — 펜촉과 펼친 책, ‘감’으로 풀던 국어를 ‘근거와 기준’으로">
+<meta property="og:image:alt" content="국어빛 — 패턴을 알면 정답이 보인다. 평가원의 출제 원리를 읽는 국어">
 <meta property="og:type" content="website">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" type="image/png" sizes="64x64" href="koreanbit-favicon.png">
@@ -37,7 +37,7 @@
       "alternateName": ["국어빛", "KOREANBIT"],
       "url": "https://koreanbit.github.io/",
       "logo": "https://koreanbit.github.io/koreanbit-logo.png",
-      "image": "https://koreanbit.github.io/koreanbit-og.png?v=2",
+      "image": "https://koreanbit.github.io/koreanbit-og.png?v=3",
       "description": "서울·위례와 강남권의 고등 국어를 근거와 기준으로 읽는 법을 연구하고 기록하는 고등 국어 연구소입니다. 고1·고2 내신·서술형, 고3·N수 2028 수능 국어(화법과 언어·독서와 작문·문학), 송파·위례 주요 고교 국어 내신 분석과 학습 칼럼을 제공합니다.",
       "areaServed": [
         {"@type": "AdministrativeArea", "name": "서울특별시 송파구"},
@@ -238,6 +238,23 @@
   .kakao-btn:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(180,150,0,.24);}
   .kakao-btn:active{transform:translateY(0);}
 
+  /* brand banner — 대문 아래 패턴 배너 */
+  section.brand-banner{
+    padding:clamp(22px,3vw,36px) clamp(16px,4vw,24px);
+    background:var(--paper);
+    display:flex;justify-content:center;
+  }
+  .brand-banner img{
+    display:block;
+    width:100%;max-width:880px;height:auto;
+    border-radius:14px;
+    box-shadow:0 12px 32px rgba(15,23,42,.16);
+  }
+  @media (max-width:600px){
+    section.brand-banner{padding:18px 14px;}
+    .brand-banner img{border-radius:10px;}
+  }
+
   /* intro — 대문 바로 아래 소개 글 (흰 바탕) */
   section#about{padding-top:36px;}
   .intro{padding-bottom:40px;margin-bottom:42px;border-bottom:1px solid var(--line);}
@@ -409,6 +426,10 @@
       </div>
     </div>
   </div>
+</section>
+
+<section class="brand-banner" aria-label="국어빛 핵심 수업 기준">
+  <img src="koreanbit-pattern-banner.jpg" alt="국어빛 — 패턴을 알면 정답이 보인다. 평가원의 출제 원리를 읽는 국어. 출제패턴분석 · 오답설계역추적 · 근거중심 판단" width="1536" height="1024">
 </section>
 
 <section id="about">
